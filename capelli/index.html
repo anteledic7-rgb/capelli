@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#faf8f5">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <title>Capelli — Frizerski salon, Makarska · Since 2002</title>
+  <meta name="description" content="Frizerski salon Capelli u Makarskoj, od 2002. godine. Šišanje, farbanje i njega kose — isti tim, generacije povjerenja.">
+  <link rel="canonical" href="https://www.capelli-salon.hr/">
+
+  <meta property="og:type" content="business.business">
+  <meta property="og:title" content="Capelli — Frizerski salon, Makarska · Since 2002">
+  <meta property="og:description" content="Frizerski salon Capelli u Makarskoj, od 2002. godine. Individualan pristup, isti tim, generacije povjerenja.">
+  <meta property="og:url" content="https://www.capelli-salon.hr/">
+  <meta property="og:image" content="https://www.capelli-salon.hr/assets/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="hr_HR">
+  <meta property="og:site_name" content="Capelli">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Capelli — Frizerski salon, Makarska · Since 2002">
+  <meta name="twitter:description" content="Frizerski salon Capelli u Makarskoj, od 2002. godine. Isti tim, generacije povjerenja.">
+  <meta name="twitter:image" content="https://www.capelli-salon.hr/assets/images/og-image.jpg">
+
+  <!-- Static fallback for non-JS crawlers; main.js overwrites this from assets/js/config.js at load -->
+  <script type="application/ld+json" id="business-json-ld">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Capelli",
+    "image": "https://www.capelli-salon.hr/assets/images/og-image.jpg",
+    "@id": "https://www.capelli-salon.hr/",
+    "url": "https://www.capelli-salon.hr/",
+    "telephone": "+385-XX-XXX-XXXX",
+
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "",
+      "addressLocality": "Makarska",
+      "postalCode": "21300",
+      "addressCountry": "HR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 43.2969,
+      "longitude": 17.0175
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "20:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "15:00" }
+    ],
+    "foundingDate": "2002",
+    "sameAs": [
+      "https://www.instagram.com/capelli.makarska",
+      "https://www.facebook.com/capelli.makarska"
+    ]
+  }
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/favicon.svg">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image" href="assets/images/hero-poster.jpg" fetchpriority="high">
+
+  <!-- Non-blocking font load: page renders immediately; fonts swap in on load -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,450;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,450&family=Manrope:wght@300;400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,450;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,450&family=Manrope:wght@300;400;500;600&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,450;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,450&family=Manrope:wght@300;400;500;600&display=swap"></noscript>
+
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+
+  <!-- Ensure content is visible when JavaScript is disabled -->
+  <noscript>
+    <style>
+      .reveal, .reveal-image { opacity: 1 !important; transform: none !important; }
+      .reveal-image img { transform: none !important; }
+      .hero__scroll-cue-stem { animation: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Preskoči na sadržaj</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="/" class="brand" aria-label="Capelli — početna stranica">
+        <span class="brand__wordmark">Capelli</span>
+        <span class="brand__since"><span class="brand__since-line" aria-hidden="true"></span>Since 2002<span class="brand__since-line" aria-hidden="true"></span></span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Otvori navigaciju">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Glavna navigacija" data-open="false">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#usluge">Naše usluge</a></li>
+          <li><a class="site-nav__link" href="#proizvodi">Njega</a></li>
+          <li><a class="site-nav__link" href="#recenzije">Recenzije</a></li>
+          <li><a class="site-nav__link" href="#galerija">Galerija</a></li>
+          <li><a class="site-nav__link" href="#o-nama">O nama</a></li>
+          <li><a class="site-nav__link" href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <a href="#rezervacija" class="btn btn--outline">Rezervacija</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="hero" aria-label="Naslovna sekcija">
+      <div class="hero__media" aria-hidden="true">
+        <img
+          src="assets/images/hero-poster.jpg"
+          alt=""
+          width="1920"
+          height="1080"
+          fetchpriority="high"
+          decoding="async">
+      </div>
+      <div class="hero__content">
+        <div class="hero__meta" aria-hidden="true">
+          <span class="hero__meta-line"></span>
+          <span class="eyebrow eyebrow--accent">Makarska rivijera · Since 2002</span>
+          <span class="hero__meta-line"></span>
+        </div>
+        <h1 class="hero__title">Vaša kosa.<br><i>Naše umijeće.</i></h1>
+        <p class="hero__lead">Mjesto gdje ljepota, njega i iskustvo stvaraju <em>savršen</em> izgled — svaki put.</p>
+        <div class="hero__actions">
+          <a href="#rezervacija" class="btn btn--primary">Rezervirajte termin</a>
+          <a href="#o-nama" class="btn btn--ghost">Naša priča</a>
+        </div>
+      </div>
+      <div class="hero__scroll-cue" aria-hidden="true">
+        <span>Scroll</span>
+        <span class="hero__scroll-cue-stem"></span>
+      </div>
+
+      <div class="hero__botanical" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 860" fill="none">
+          <path d="M480,-10 C465,90 442,186 418,292 C394,398 376,472 350,578 C324,684 298,762 265,850" stroke="#9c8a6b" stroke-width="2" stroke-linecap="round"/>
+          <path d="M480,-10 C490,-35 505,-55 518,-68" stroke="#9c8a6b" stroke-width="1.4" stroke-linecap="round"/>
+          <path d="M432,250 C452,232 476,218 506,208" stroke="#9c8a6b" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M366,524 C386,508 410,496 438,490" stroke="#9c8a6b" stroke-width="1.4" stroke-linecap="round"/>
+          <g transform="translate(472,40) rotate(155)"><path d="M0,0 C7,-6 32,-5 44,0 C32,5 7,6 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(476,55) rotate(-22)"><path d="M0,0 C7,-6 32,-5 44,0 C32,5 7,6 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(460,95) rotate(152)"><path d="M0,0 C8,-7 36,-6 50,0 C36,6 8,7 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(464,112) rotate(-20)"><path d="M0,0 C8,-7 36,-6 50,0 C36,6 8,7 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(449,150) rotate(150)"><path d="M0,0 C9,-7 40,-6 55,0 C40,6 9,7 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(453,168) rotate(-18)"><path d="M0,0 C9,-7 40,-6 55,0 C40,6 9,7 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(440,205) rotate(148)"><path d="M0,0 C9,-7 40,-6 56,0 C40,6 9,7 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(443,224) rotate(-16)"><path d="M0,0 C9,-7 40,-6 56,0 C40,6 9,7 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(454,238) rotate(-42)"><path d="M0,0 C7,-6 30,-5 42,0 C30,5 7,6 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(480,220) rotate(-54)"><path d="M0,0 C7,-6 30,-5 42,0 C30,5 7,6 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(506,211) rotate(-68)"><path d="M0,0 C6,-5 26,-4 36,0 C26,4 6,5 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(426,258) rotate(148)"><path d="M0,0 C9,-7 40,-6 56,0 C40,6 9,7 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(429,278) rotate(-15)"><path d="M0,0 C9,-7 40,-6 56,0 C40,6 9,7 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(413,312) rotate(147)"><path d="M0,0 C9,-7 40,-6 56,0 C40,6 9,7 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(416,332) rotate(-14)"><path d="M0,0 C9,-7 40,-6 56,0 C40,6 9,7 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(400,365) rotate(146)"><path d="M0,0 C9,-7 40,-6 56,0 C40,6 9,7 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(403,385) rotate(-14)"><path d="M0,0 C9,-7 40,-6 56,0 C40,6 9,7 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(387,418) rotate(146)"><path d="M0,0 C9,-7 38,-6 54,0 C38,6 9,7 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(390,438) rotate(-13)"><path d="M0,0 C9,-7 38,-6 54,0 C38,6 9,7 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(374,465) rotate(145)"><path d="M0,0 C9,-7 38,-6 54,0 C38,6 9,7 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(377,485) rotate(-13)"><path d="M0,0 C9,-7 38,-6 54,0 C38,6 9,7 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(388,508) rotate(-44)"><path d="M0,0 C7,-6 28,-5 40,0 C28,5 7,6 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(414,497) rotate(-58)"><path d="M0,0 C6,-5 26,-4 36,0 C26,4 6,5 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(438,492) rotate(-72)"><path d="M0,0 C5,-4 22,-3 30,0 C22,3 5,4 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(360,520) rotate(144)"><path d="M0,0 C9,-7 38,-6 54,0 C38,6 9,7 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(363,540) rotate(-12)"><path d="M0,0 C9,-7 38,-6 54,0 C38,6 9,7 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(347,572) rotate(144)"><path d="M0,0 C8,-6 35,-5 50,0 C35,5 8,6 0,0" fill="#9c8a6b"/></g>
+          <g transform="translate(350,591) rotate(-12)"><path d="M0,0 C8,-6 35,-5 50,0 C35,5 8,6 0,0" fill="#9c8a6b"/></g>
+          <circle cx="460" cy="128" r="5.5" fill="#9c8a6b" opacity="0.75"/>
+          <circle cx="470" cy="121" r="4" fill="#9c8a6b" opacity="0.65"/>
+          <circle cx="474" cy="133" r="3.5" fill="#9c8a6b" opacity="0.55"/>
+          <circle cx="418" cy="348" r="5" fill="#9c8a6b" opacity="0.70"/>
+          <circle cx="427" cy="341" r="3.5" fill="#9c8a6b" opacity="0.60"/>
+          <circle cx="432" cy="353" r="3" fill="#9c8a6b" opacity="0.55"/>
+          <circle cx="363" cy="555" r="5" fill="#9c8a6b" opacity="0.70"/>
+          <circle cx="371" cy="548" r="3.5" fill="#9c8a6b" opacity="0.60"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="story reveal" id="o-nama" aria-labelledby="story-title">
+      <div class="story__media reveal-image">
+        <img
+          src="assets/images/story-owner.jpg"
+          alt="Toplina salona — prirodno svjetlo, elegantan interijer, mirna atmosfera"
+          width="900"
+          height="1200"
+          loading="lazy"
+          decoding="async">
+      </div>
+      <div class="story__content">
+        <span class="eyebrow eyebrow--accent">Naša priča</span>
+        <h2 class="story__title" id="story-title">Naša priča</h2>
+        <p class="story__text">Capelli je otvoren 2002. godine s jednostavnom željom – pružiti kvalitetnu uslugu u ugodnoj i opuštenoj atmosferi.</p>
+        <p class="story__text">Više od dvadeset godina kasnije i dalje vjerujemo da su najvažniji kvaliteta rada, pažnja prema detaljima i povjerenje koje gradimo sa svakim klijentom.</p>
+        <p class="story__text story__text--closing">Hvala svima koji su dio naše priče.</p>
+      </div>
+    </section>
+
+    <section class="story story--secondary reveal" aria-labelledby="location-title">
+      <div class="story__media reveal-image">
+        <img
+          src="assets/images/story-location.jpg"
+          alt="Novi enterijer salona, svijetao prostor s prirodnim materijalima"
+          width="900"
+          height="900"
+          loading="lazy"
+          decoding="async">
+      </div>
+      <div class="story__content">
+        <span class="eyebrow eyebrow--accent">Nova lokacija</span>
+        <h2 class="story__title" id="location-title">Nova lokacija.<br>Ista posvećenost.</h2>
+        <p class="story__text">Preselili smo u novi, prostraniji salon koji pruža više svjetla, više udobnosti i još ugodnije iskustvo svakom gostu.</p>
+        <p class="story__text">Promijenila se adresa, ali ne i ono što nas prepoznaje — isti tim, ista pažnja i ista posvećenost svakom gostu.</p>
+      </div>
+    </section>
+
+    <section class="services" id="usluge" aria-labelledby="services-title">
+      <div class="services__inner">
+        <div class="services__head reveal">
+          <span class="eyebrow section-eyebrow--center">Naše usluge</span>
+          <h2 class="services__title" id="services-title">Individualan pristup za svaku vrstu kose.</h2>
+        </div>
+
+        <ul class="service-list reveal">
+          <li class="service-item">
+            <div class="service-item__content">
+              <h3 class="service-item__title">Šišanje &amp; oblikovanje</h3>
+              <p class="service-item__description">Rez prilagođen obliku lica, teksturi kose i vašem svakodnevnom načinu stiliziranja.</p>
+              <p class="service-item__contact-note">Za cijene i dostupnost termina kontaktirajte nas putem WhatsAppa.</p>
+            </div>
+          </li>
+          <li class="service-item">
+            <div class="service-item__content">
+              <h3 class="service-item__title">Farbanje &amp; pramenovi</h3>
+              <p class="service-item__description">Balayage, AirTouch i klasično bojanje uz individualan odabir nijanse i tehnike.</p>
+              <p class="service-item__contact-note">Za cijene i dostupnost termina kontaktirajte nas putem WhatsAppa.</p>
+            </div>
+          </li>
+          <li class="service-item">
+            <div class="service-item__content">
+              <h3 class="service-item__title">Njega &amp; tretmani</h3>
+              <p class="service-item__description">Profesionalni tretmani za obnovu, hidrataciju i dugotrajnu njegu zdrave kose.</p>
+              <p class="service-item__contact-note">Za cijene i dostupnost termina kontaktirajte nas putem WhatsAppa.</p>
+            </div>
+          </li>
+          <li class="service-item">
+            <div class="service-item__content">
+              <h3 class="service-item__title">Svečane frizure</h3>
+              <p class="service-item__description">Za vjenčanja, mature i svečanosti — frizura koja izdrži cijelu noć, do zadnje fotografije.</p>
+              <p class="service-item__contact-note">Za cijene i dostupnost termina kontaktirajte nas putem WhatsAppa.</p>
+            </div>
+          </li>
+          <li class="service-item">
+            <div class="service-item__content">
+              <h3 class="service-item__title">Muško šišanje</h3>
+              <p class="service-item__description">Klasične i moderne muške frizure, s istom preciznošću i istim majstorima.</p>
+              <p class="service-item__contact-note">Za cijene i dostupnost termina kontaktirajte nas putem WhatsAppa.</p>
+            </div>
+          </li>
+          <li class="service-item">
+            <div class="service-item__content">
+              <h3 class="service-item__title">Dječje frizure</h3>
+              <p class="service-item__description">Strpljiv pristup za najmlađe goste, bez žurbe i bez suza.</p>
+              <p class="service-item__contact-note">Za cijene i dostupnost termina kontaktirajte nas putem WhatsAppa.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="products reveal" id="proizvodi" aria-labelledby="products-title">
+      <div class="products__head">
+        <span class="eyebrow">Preporučena njega</span>
+        <h2 class="products__title" id="products-title">Proizvodi koje koristimo, sada i za vaš dom.</h2>
+        <p>Ista profesionalna njega koju primjenjujemo u salonu tijekom svakog tretmana — dostupna i za svakodnevnu upotrebu kod kuće.</p>
+      </div>
+      <ul class="product-grid">
+        <li class="product-card">
+          <div class="product-card__image reveal-image">
+            <img src="assets/images/product-shampoo.jpg" alt="Hidratantni šampon" width="600" height="800" loading="lazy" decoding="async">
+          </div>
+          <h3 class="product-card__name">Hidratantni šampon</h3>
+        </li>
+        <li class="product-card">
+          <div class="product-card__image reveal-image">
+            <img src="assets/images/product-conditioner.jpg" alt="Regenerator za suhu kosu" width="600" height="800" loading="lazy" decoding="async">
+          </div>
+          <h3 class="product-card__name">Regenerator za suhu kosu</h3>
+        </li>
+        <li class="product-card">
+          <div class="product-card__image reveal-image">
+            <img src="assets/images/product-serum.jpg" alt="Serum protiv sekundica" width="600" height="800" loading="lazy" decoding="async">
+          </div>
+          <h3 class="product-card__name">Serum protiv sekundica</h3>
+        </li>
+        <li class="product-card">
+          <div class="product-card__image reveal-image">
+            <img src="assets/images/product-spray.jpg" alt="Termo-zaštitni sprej" width="600" height="800" loading="lazy" decoding="async">
+          </div>
+          <h3 class="product-card__name">Termo-zaštitni sprej</h3>
+        </li>
+      </ul>
+    </section>
+
+    <section class="booking" id="rezervacija" aria-labelledby="booking-title">
+      <div class="booking__inner reveal">
+        <span class="eyebrow eyebrow--accent section-eyebrow--center">Rezervacija</span>
+        <h2 class="booking__title" id="booking-title">Vaš termin, dogovoren u par redaka.</h2>
+        <p class="booking__lead">Ispunite obrazac — WhatsApp će se otvoriti s vašim upisom spreman za slanje.</p>
+
+        <form class="booking-form" id="booking-form" novalidate>
+          <div class="booking-form__group">
+            <label class="booking-form__label" for="booking-name">Ime i prezime</label>
+            <input class="booking-form__input" id="booking-name" name="name" type="text" autocomplete="name" required aria-describedby="error-name">
+            <span class="booking-form__error" id="error-name" role="alert" hidden>Unesite ime i prezime.</span>
+          </div>
+
+          <div class="booking-form__group">
+            <label class="booking-form__label" for="booking-service">Usluga</label>
+            <select class="booking-form__input booking-form__select" id="booking-service" name="service" required aria-describedby="error-service">
+              <option value="" disabled selected>Odaberite uslugu</option>
+              <option value="sisanje">Šišanje &amp; oblikovanje</option>
+              <option value="farbanje">Farbanje &amp; pramenovi</option>
+              <option value="njega">Njega &amp; tretmani</option>
+              <option value="svecana">Svečana frizura</option>
+              <option value="musko">Muško šišanje</option>
+              <option value="djecje">Dječja frizura</option>
+            </select>
+            <span class="booking-form__error" id="error-service" role="alert" hidden>Odaberite uslugu.</span>
+          </div>
+
+          <div class="booking-form__group">
+            <label class="booking-form__label" for="booking-date">Željeni datum</label>
+            <input class="booking-form__input" id="booking-date" name="date" type="date" required aria-describedby="error-date">
+            <span class="booking-form__error" id="error-date" role="alert" hidden>Odaberite željeni datum.</span>
+          </div>
+
+          <div class="booking-form__group">
+            <label class="booking-form__label" for="booking-phone">Telefon</label>
+            <input class="booking-form__input" id="booking-phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="error-phone">
+            <span class="booking-form__error" id="error-phone" role="alert" hidden>Unesite broj telefona.</span>
+          </div>
+
+          <button type="submit" class="booking-form__submit">Pošaljite upit</button>
+          <p class="booking-form__note">Nakon slanja, WhatsApp će se otvoriti s vašim upisom — pritisnite Pošalji za potvrdu termina.</p>
+
+          <p class="booking-form__status booking-form__status--success" id="booking-success" role="status" aria-live="polite" hidden>
+            WhatsApp se otvara s vašim upisom. Pritisnite Pošalji za potvrdu termina.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <section class="reviews reveal" id="recenzije" aria-labelledby="reviews-title">
+      <span class="eyebrow section-eyebrow--center">Google recenzije</span>
+      <h2 class="reviews__title" id="reviews-title">Riječi naših klijenata.</h2>
+      <!-- Replace with the live Google rating widget once the Places API key is configured -->
+      <a
+        href="https://www.google.com/maps"
+        data-config-href="social.googleReviews"
+        class="btn btn--ghost"
+        target="_blank"
+        rel="noopener noreferrer">
+        Pogledajte naše Google recenzije
+      </a>
+    </section>
+
+    <section class="gallery reveal" id="galerija" aria-labelledby="gallery-title">
+      <div class="gallery__head">
+        <span class="eyebrow">Instagram &amp; galerija</span>
+        <h2 class="gallery__title" id="gallery-title">Trenutci iz salona</h2>
+      </div>
+      <ul class="gallery-grid">
+        <li class="gallery-item gallery-item--feature media-frame reveal-image">
+          <img src="assets/images/gallery-facade.jpg" alt="Fasada salona izvana, popodnevno svjetlo" width="1400" height="1400" loading="lazy" decoding="async">
+          <span class="media-frame__caption" aria-hidden="true">Fasada salona</span>
+        </li>
+        <li class="gallery-item gallery-item--wide media-frame reveal-image">
+          <img src="assets/images/gallery-reception.jpg" alt="Recepcija, topla i mirna atmosfera" width="1400" height="1000" loading="lazy" decoding="async">
+          <span class="media-frame__caption" aria-hidden="true">Recepcija</span>
+        </li>
+        <li class="gallery-item gallery-item--wide media-frame reveal-image">
+          <img src="assets/images/gallery-hands-cutting.jpg" alt="Ruke frizera dok reže kosu, krupni plan" width="1400" height="1000" loading="lazy" decoding="async">
+          <span class="media-frame__caption" aria-hidden="true">Ruke · Šišanje</span>
+        </li>
+        <li class="gallery-item gallery-item--compact media-frame reveal-image">
+          <img src="assets/images/gallery-hair-wash.jpg" alt="Ritual pranja kose, topli ručnik" width="1000" height="1000" loading="lazy" decoding="async">
+          <span class="media-frame__caption" aria-hidden="true">Ritual pranja</span>
+        </li>
+        <li class="gallery-item gallery-item--compact media-frame reveal-image">
+          <img src="assets/images/gallery-hair-texture.jpg" alt="Krupni plan teksture kose na svjetlu" width="1000" height="1000" loading="lazy" decoding="async">
+          <span class="media-frame__caption" aria-hidden="true">Tekstura kose</span>
+        </li>
+        <li class="gallery-item gallery-item--compact media-frame reveal-image">
+          <img src="assets/images/gallery-client-smile.jpg" alt="Klijentica se smiješi nakon transformacije frizure" width="1000" height="1000" loading="lazy" decoding="async">
+          <span class="media-frame__caption" aria-hidden="true">Rezultat &amp; osmijeh</span>
+        </li>
+      </ul>
+      <div class="gallery__footer">
+        <a
+          href="https://www.instagram.com/capelli.makarska"
+          data-config-href="social.instagram"
+          class="btn btn--ghost"
+          target="_blank"
+          rel="noopener noreferrer">
+          Pratite nas @capelli.makarska
+        </a>
+      </div>
+    </section>
+
+    <section class="contact reveal" id="kontakt" aria-labelledby="contact-title">
+      <div class="contact__inner">
+        <div>
+          <div class="contact__head">
+            <span class="eyebrow">Posjetite nas</span>
+            <h2 class="contact__title" id="contact-title">Lako nas je pronaći.</h2>
+          </div>
+          <address class="contact-details">
+            <div class="contact-detail">
+              <p class="contact-detail__label">Adresa</p>
+              <p>Makarska, Hrvatska</p>
+              <p>Besplatan parking u blizini salona</p>
+            </div>
+            <div class="contact-detail">
+              <p class="contact-detail__label">Radno vrijeme</p>
+              <div data-config-hours>
+                <p>Pon–Pet: 8:00–20:00</p>
+                <p>Subota: 8:00–15:00 · Nedjelja: zatvoreno</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <p class="contact-detail__label">WhatsApp Reservations &amp; Enquiries</p>
+              <p>
+                <a
+                  href="https://wa.me/385981809623"
+                  data-wa-message="booking"
+                  target="_blank"
+                  rel="noopener noreferrer">098 180 9623</a>
+              </p>
+            </div>
+            <div class="contact-detail">
+              <p class="contact-detail__label">Kontakt</p>
+              <p><a href="tel:+38598180 9623" data-config-href="contact.phoneHref" data-config-text="contact.phoneDisplay">+385 98 180 9623</a></p>
+              <p><a href="mailto:info@capelli-salon.hr" data-config-href="contact.emailHref" data-config-text="contact.email">info@capelli-salon.hr</a></p>
+            </div>
+          </address>
+          <div class="contact__actions">
+            <a
+              href="https://wa.me/385981809623"
+              data-wa-message="booking"
+              class="btn btn--primary"
+              target="_blank"
+              rel="noopener noreferrer">WhatsApp</a>
+            <a href="https://www.instagram.com/capelli.makarska" data-config-href="social.instagram" class="btn btn--ghost" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.google.com/maps" data-config-href="social.googleReviews" class="btn btn--ghost" target="_blank" rel="noopener noreferrer">Google recenzije</a>
+          </div>
+        </div>
+
+        <div class="contact__visuals">
+          <div class="contact-photo contact-photo--entrance media-frame reveal-image">
+            <img src="assets/images/contact-entrance.jpg" alt="Ulaz u salon, pogled s ulice" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="media-frame__caption" aria-hidden="true">Ulaz u salon</span>
+          </div>
+          <!-- Replace with a real Google Maps iframe embed once the place ID is confirmed -->
+          <div class="contact-photo contact-photo--map media-frame reveal-image">
+            <img src="assets/images/contact-map.jpg" alt="Karta lokacije salona u Makarskoj" width="1200" height="750" loading="lazy" decoding="async">
+            <span class="media-frame__caption" aria-hidden="true">Google Maps · Lokacija</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__watermark" aria-hidden="true">SINCE 2002</div>
+    <div class="site-footer__inner">
+      <div class="site-footer__brand">
+        <a href="/" class="brand brand--large" aria-label="Capelli — početna stranica">
+          <span class="brand__wordmark">Capelli</span>
+          <span class="brand__since"><span class="brand__since-line" aria-hidden="true"></span>Since 2002<span class="brand__since-line" aria-hidden="true"></span></span>
+          <span class="brand__tagline">Frizerski salon · Makarska</span>
+        </a>
+        <p class="site-footer__about">Frizerski salon Capelli u Makarskoj, od 2002. godine. Nova lokacija, ista posvećenost koju poznajete.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Navigacija u podnožju">
+        <h2 class="footer-nav__heading">Navigacija</h2>
+        <a href="#usluge">Naše usluge</a>
+        <a href="#proizvodi">Njega</a>
+        <a href="#recenzije">Recenzije</a>
+        <a href="#o-nama">O nama</a>
+      </nav>
+
+      <nav class="footer-nav" aria-label="Pratite nas na društvenim mrežama">
+        <h2 class="footer-nav__heading">Pratite nas</h2>
+        <a href="https://www.instagram.com/capelli.makarska" data-config-href="social.instagram" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.facebook.com/capelli.makarska" data-config-href="social.facebook" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://wa.me/385XXXXXXXX" data-config-href="social.whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="https://www.google.com/maps" data-config-href="social.googleReviews" target="_blank" rel="noopener noreferrer">Google recenzije</a>
+      </nav>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 Capelli. Sva prava pridržana.</span>
+      <span>Design &amp; development by LDI</span>
+    </div>
+  </footer>
+
+  <nav class="sticky-actions" id="sticky-actions" aria-label="Brze akcije">
+    <a href="#rezervacija" class="sticky-actions__primary">Rezervirajte</a>
+    <a
+      href="https://wa.me/385981809623"
+      data-wa-message="general"
+      class="sticky-actions__secondary"
+      target="_blank"
+      rel="noopener noreferrer">WhatsApp</a>
+  </nav>
+
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

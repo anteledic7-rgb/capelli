@@ -1,0 +1,176 @@
+/* ==========================================================================
+   Design tokens
+   ========================================================================== */
+
+:root {
+  /* Color */
+  --color-bg:           #faf8f5;
+  --color-surface:      #f5f2ed;
+  --color-stone:        #e8e3dc;
+  --color-accent:       #9c8a6b;
+  --color-accent-deep:  #7c6c50;
+  --color-ink:          #262626;
+  --color-ink-soft:     rgba(38, 38, 38, 0.62);
+  --color-ink-faint:    rgba(38, 38, 38, 0.4);
+  --color-border:       rgba(38, 38, 38, 0.06);
+  --color-border-soft:  rgba(38, 38, 38, 0.04);
+  --color-on-dark:      #f5f2ed;
+
+  /* Typography */
+  --font-display: 'Fraunces', serif;
+  --font-body:    'Manrope', sans-serif;
+
+  /* Content widths */
+  --content-width-narrow: 720px;
+  --content-width:        1120px;
+  --content-width-wide:   1300px;
+
+  /* Spacing scale */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 40px;
+  --space-5: 64px;
+  --space-6: 120px;
+
+  /* Motion */
+  --ease:          cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-slow:     cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 0.5s;
+  --duration-base: 0.7s;
+  --duration-slow: 1.8s;
+}
+
+/* ==========================================================================
+   Reset
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+}
+
+blockquote,
+address {
+  font-style: normal;
+  margin: 0;
+}
+
+/* ==========================================================================
+   Base typography
+   ========================================================================== */
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-weight: 300;
+  line-height: 1.8;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+/* ==========================================================================
+   Global utilities
+   ========================================================================== */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: var(--space-2);
+  z-index: 100;
+  background: var(--color-ink);
+  color: var(--color-bg);
+  padding: var(--space-2) var(--space-3);
+  font-size: 0.85rem;
+  transition: top var(--duration-fast) var(--ease);
+}
+
+.skip-link:focus-visible {
+  top: var(--space-2);
+}
+
+:focus-visible {
+  outline: 1.5px solid var(--color-accent-deep);
+  outline-offset: 4px;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-body);
+  text-transform: uppercase;
+  letter-spacing: 0.28em;
+  font-size: 0.62rem;
+  font-weight: 500;
+  color: var(--color-ink-faint);
+}
+
+.eyebrow--accent {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--color-accent-deep);
+}
+
+.eyebrow--accent::before {
+  content: '';
+  display: inline-block;
+  width: 22px;
+  height: 1px;
+  background: var(--color-accent-deep);
+  flex: none;
+}
+
+.section-eyebrow--center {
+  text-align: center;
+}

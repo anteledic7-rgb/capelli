@@ -1,0 +1,297 @@
+Modify the existing Capelli Hair Salon website so that all pricing is removed and the entire booking and customer communication flow is handled exclusively through WhatsApp.
+
+Use the following WhatsApp number throughout the entire project:
+
++385 98 180 9623
+
+International format (used in code):
+
+385981809623
+
+Do NOT redesign the website. Keep the existing luxury, elegant, minimalist visual style, typography, spacing, animations, colors, and layout. Only implement the changes described below.
+
+-------------------------------------------------------
+1. REMOVE ALL SERVICE PRICES
+-------------------------------------------------------
+
+Locate every component, data file, object and section where service prices are displayed.
+
+Remove:
+
+- all prices
+- euro symbols (€)
+- "from €..."
+- price ranges
+- price badges
+- price fields if they are no longer used
+
+Keep:
+
+- service name
+- service description
+- service image
+- existing card layout
+
+Below each service description add the following text:
+
+"For pricing and availability, please contact us via WhatsApp."
+
+Add a button to every service card:
+
+"Ask via WhatsApp"
+
+-------------------------------------------------------
+2. SERVICE WHATSAPP BUTTON
+-------------------------------------------------------
+
+Each service button should open WhatsApp using the following number:
+
+385981809623
+
+The message must automatically include the selected service name.
+
+Example:
+
+Hello,
+I'm interested in the following service:
+
+[Service Name]
+
+Could you please tell me the price and your available appointment times?
+
+Use:
+
+https://wa.me/385981809623?text=
+
+Always encode the message using encodeURIComponent().
+
+-------------------------------------------------------
+3. HEADER "BOOK NOW" BUTTON
+-------------------------------------------------------
+
+The "BOOK NOW" button in the navigation must NO LONGER:
+
+- scroll to the booking form
+- open a booking page
+- open a modal
+- navigate anywhere inside the website
+
+Instead it should directly open WhatsApp with the following message:
+
+Hello,
+I would like to book an appointment at Capelli Hair Salon.
+Could you please send me your available appointment times?
+
+Desktop:
+Open WhatsApp Web in a new tab.
+
+Mobile:
+Open the WhatsApp application.
+
+All external links must include:
+
+target="_blank"
+
+rel="noopener noreferrer"
+
+-------------------------------------------------------
+4. REMOVE THE BOOKING FORM
+-------------------------------------------------------
+
+Completely remove the existing booking form, including:
+
+- name
+- service selector
+- preferred date
+- phone number
+- submit button
+- validation
+- JavaScript logic
+- state
+- event handlers
+- API calls
+- form components
+
+After removing it:
+
+- remove unused imports
+- remove unused functions
+- remove unused state
+- remove dead code
+- remove broken anchor links
+
+-------------------------------------------------------
+5. NEW WHATSAPP BOOKING SECTION
+-------------------------------------------------------
+
+Replace the old booking form with a clean luxury CTA section.
+
+Heading:
+
+Book Your Appointment
+
+Text:
+
+For pricing, availability and appointments, simply contact us via WhatsApp.
+
+Primary Button:
+
+Book via WhatsApp
+
+Button opens:
+
+Hello,
+I would like to book an appointment at Capelli Hair Salon.
+Could you please send me your available appointment times?
+
+Do NOT use the default green WhatsApp style.
+
+Keep the button consistent with the website:
+
+- anthracite
+- black
+- elegant outline
+- luxury appearance
+- small WhatsApp icon
+
+-------------------------------------------------------
+6. FLOATING WHATSAPP BUTTON
+-------------------------------------------------------
+
+Add a floating WhatsApp button visible on every page.
+
+Requirements:
+
+- fixed position
+- bottom right
+- responsive
+- keyboard accessible
+- aria-label
+- hover animation
+- subtle shadow
+- should not overlap cookie banner
+- should not cover important content
+
+Message:
+
+Hello,
+I have a question about Capelli Hair Salon.
+
+-------------------------------------------------------
+7. CONTACT SECTION
+-------------------------------------------------------
+
+In the contact section clearly present WhatsApp as the primary communication channel.
+
+Display:
+
+WhatsApp Reservations & Enquiries
+
+Display phone number:
+
+098 180 9623
+
+Internally always use:
+
+385981809623
+
+-------------------------------------------------------
+8. CENTRAL WHATSAPP CONFIGURATION
+-------------------------------------------------------
+
+Do NOT hardcode the WhatsApp number in multiple files.
+
+Create one shared configuration/helper.
+
+Example:
+
+const WHATSAPP_NUMBER = "385981809623";
+
+export function createWhatsAppUrl(message) {
+    return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+}
+
+Also create reusable message helpers:
+
+general()
+
+booking()
+
+service(serviceName)
+
+Every component must use these helper functions.
+
+-------------------------------------------------------
+9. ACCESSIBILITY
+-------------------------------------------------------
+
+Ensure:
+
+- semantic HTML
+- keyboard accessibility
+- aria-labels
+- proper focus styles
+- no clickable divs
+- proper button/link elements
+
+-------------------------------------------------------
+10. DESIGN
+-------------------------------------------------------
+
+Preserve the current premium design.
+
+Do NOT modify:
+
+- logo
+- navigation layout
+- gallery
+- testimonials
+- about section
+- typography
+- colors
+- animations
+
+Only replace booking and pricing functionality.
+
+-------------------------------------------------------
+11. FINAL QA
+-------------------------------------------------------
+
+After implementation verify that:
+
+✓ No prices remain anywhere on the website.
+
+✓ No euro symbols remain.
+
+✓ The booking form has been completely removed.
+
+✓ Every "Book Now" button opens WhatsApp.
+
+✓ Every service sends its own service name.
+
+✓ All WhatsApp links use:
+
+385981809623
+
+✓ No JavaScript errors remain.
+
+✓ No unused imports remain.
+
+✓ No dead code remains.
+
+✓ No broken routes or anchors remain.
+
+✓ Everything is fully responsive.
+
+Before making changes, inspect the project structure and identify:
+
+- service components
+- pricing data
+- booking form
+- navigation button
+- contact section
+- layout component
+
+Implement only targeted modifications while preserving the existing architecture and design.
+
+At the end, provide a summary of every modified file and explain exactly what was changed in each one.

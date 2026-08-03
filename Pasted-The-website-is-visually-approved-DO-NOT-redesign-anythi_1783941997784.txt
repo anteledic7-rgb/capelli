@@ -1,0 +1,189 @@
+The website is visually approved.
+DO NOT redesign anything.
+Do NOT change:
+colors
+typography
+spacing
+composition
+layout
+section order
+animations
+content
+visual identity
+The current design is frozen.
+Your task is to perform the final elite front-end engineering audit.
+Imagine this project is going live for a luxury client and will be reviewed by senior engineers.
+OBJECTIVE
+Review every file in the project.
+Be extremely critical.
+Do not assume the current implementation is optimal.
+Your goal is to make the repository look as if it was handcrafted by a senior frontend architect.
+HTML AUDIT
+Inspect every HTML element.
+Improve:
+semantic correctness
+accessibility
+landmark usage
+heading hierarchy
+ARIA
+form semantics
+navigation
+metadata
+structured data
+image markup
+preload strategy
+preconnect strategy
+preload priorities
+canonical
+Open Graph
+Twitter metadata
+browser compatibility
+Remove:
+redundant wrappers
+duplicated attributes
+unnecessary classes
+unnecessary nesting
+CSS AUDIT
+Review every selector.
+Improve:
+specificity
+cascade
+maintainability
+architecture
+responsiveness
+consistency
+scalability
+Remove:
+duplicated values
+magic numbers
+repeated declarations
+unnecessary transitions
+unused variables
+dead selectors
+legacy code
+Review:
+spacing scale
+typography scale
+breakpoints
+animation timing
+z-index architecture
+naming consistency
+If something can be simplified, simplify it.
+If something can become reusable, make it reusable.
+PERFORMANCE
+Run a complete performance audit.
+Look for:
+Largest Contentful Paint
+CLS
+INP
+render blocking
+unused CSS
+unused JS
+paint complexity
+layout shifts
+font loading
+image optimization
+critical rendering path
+GPU acceleration
+compositing
+memory usage
+Avoid unnecessary repaints.
+Avoid forced reflows.
+Improve loading performance wherever possible.
+ACCESSIBILITY
+Audit everything.
+Keyboard navigation
+Screen readers
+Focus management
+ARIA labels
+Contrast
+Forms
+Links
+Buttons
+Images
+Reduced motion
+Semantic landmarks
+Target WCAG AA compliance.
+RESPONSIVE REVIEW
+Review every breakpoint.
+Desktop
+Laptop
+Tablet
+Mobile
+Large phones
+Small phones
+Landscape orientation
+Ultra-wide screens
+Ensure perfect visual consistency.
+MICRO INTERACTIONS
+Review every interaction.
+Hover
+Focus
+Active
+Scroll
+Reveal animations
+Navigation
+Buttons
+Forms
+Transitions
+Make everything feel premium.
+Do not add flashy effects.
+Only improve refinement.
+CODE QUALITY
+Look for:
+duplicate logic
+large functions
+unnecessary abstractions
+missing abstractions
+poor naming
+folder organization
+component boundaries
+future scalability
+technical debt
+code smells
+Refactor where necessary.
+MAINTAINABILITY
+Imagine another senior developer inherits this project in five years.
+The project should be immediately understandable.
+Improve:
+folder structure
+comments
+documentation
+naming
+consistency
+organization
+SEO
+Review:
+titles
+descriptions
+structured data
+robots
+canonical
+Open Graph
+image metadata
+schema.org
+heading structure
+link hierarchy
+internal linking
+FINAL PROFESSIONAL REVIEW
+At the end, provide a brutally honest engineering report.
+Include:
+Overall Score (0–100)
+HTML
+CSS
+Accessibility
+Performance
+SEO
+Architecture
+Maintainability
+Scalability
+Security
+Production Readiness
+Then list:
+Every issue found
+Every improvement made
+Every improvement intentionally skipped
+Remaining technical debt
+Recommended future enhancements
+If you cannot improve something without changing the visual design, explain why instead of making unnecessary changes.
+Your goal is to produce a codebase worthy of a premium software agency delivering a production-ready Version 1.0.0 release.

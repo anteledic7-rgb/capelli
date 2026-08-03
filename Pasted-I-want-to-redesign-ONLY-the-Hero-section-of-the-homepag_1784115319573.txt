@@ -1,0 +1,132 @@
+I want to redesign ONLY the Hero section of the homepage.
+
+Do NOT modify:
+- navigation
+- other sections
+- routing
+- responsiveness
+- animations
+- existing functionality
+- project structure
+
+The redesign should feel like a premium luxury salon website similar to high-end beauty brands.
+
+----------------------------------
+HERO HEADING
+----------------------------------
+
+Replace the current heading:
+
+"Mjesto kojem se vraćate godinama."
+
+with:
+
+"Vaša kosa.
+Naše umijeće."
+
+Typography:
+
+- "Vaša kosa." should use the existing elegant dark serif font.
+- "Naše umijeće." should use an elegant italic serif font.
+- Keep the brand gold color for the second line.
+- Increase the visual hierarchy so the heading immediately attracts attention.
+
+----------------------------------
+SUBHEADING
+----------------------------------
+
+Replace:
+
+"Kod nas dolaze majke, pa njihove kćeri. Isti tim, ista pažnja, od 2002."
+
+with:
+
+"Mjesto gdje ljepota, njega i iskustvo stvaraju savršen izgled — svaki put."
+
+Style:
+
+- slightly larger
+- softer gray color
+- excellent readability
+- emphasize the word "savršen" using italic typography.
+
+----------------------------------
+BACKGROUND
+----------------------------------
+
+The current background feels too empty.
+
+Replace it with a subtle luxury editorial background.
+
+Requirements:
+
+• Add a very soft decorative olive branch or Mediterranean leaves.
+• Position it mostly on the RIGHT side of the Hero.
+• Let parts of the branch extend outside the viewport.
+• Keep the left side almost clean for the text.
+• Add a very subtle beige gradient overlay.
+• The decoration must never compete with the typography.
+
+The image should feel like:
+
+- luxury hotel branding
+- Aesop
+- Aman Resorts
+- Four Seasons
+- high-end editorial photography
+
+NOT like:
+
+- stock photography
+- generic AI art
+- salon equipment
+- people
+- hairstyles
+- scissors
+- combs
+- beauty products
+
+Use:
+
+- warm beige
+- ivory
+- champagne
+- sand
+- cream
+
+Very low saturation.
+
+Very soft blur.
+
+Very elegant.
+
+----------------------------------
+LAYOUT
+----------------------------------
+
+Keep:
+
+- "MAKARSKA RIVIJERA • SINCE 2002"
+- Reserve button
+- "Naša priča"
+- Scroll indicator
+
+Do not move the content drastically.
+
+Simply make the Hero feel more premium with better spacing and typography.
+
+----------------------------------
+IMPLEMENTATION
+----------------------------------
+
+Use a CSS background image or absolutely positioned decorative element.
+
+Do NOT use a heavy image.
+
+Optimize it for performance.
+
+Keep excellent Lighthouse performance.
+
+The Hero should look minimal, luxurious, calm, timeless and premium rather than decorative.
+
+The final result should resemble the visual quality of luxury hotel or premium salon websites rather than a typical local business website.

@@ -1,0 +1,352 @@
+Modify the existing Capelli Hair Salon website so that all service prices are removed, while the existing booking form remains available.
+
+The booking form must collect the customer’s information and then generate a structured WhatsApp enquiry using the submitted form data.
+
+Use this WhatsApp number throughout the entire project:
+
+Displayed number:
+098 180 9623
+
+International format used in code:
+385981809623
+
+Do not redesign the website. Preserve the existing luxury, elegant and minimalist visual style, including typography, spacing, colors, animations and responsive behavior.
+
+-------------------------------------------------------
+1. REMOVE ALL SERVICE PRICES
+-------------------------------------------------------
+
+Locate every component, data file and section where service prices are displayed.
+
+Remove:
+
+- all prices
+- euro symbols
+- “from” prices
+- price ranges
+- price badges
+- unused price fields, if they are no longer required
+
+Keep:
+
+- service name
+- service description
+- service image
+- existing card design
+
+Below each service description, add:
+
+“For pricing and availability, please contact us via WhatsApp.”
+
+Do not add a separate WhatsApp button to every service unless one already exists in the current design.
+
+-------------------------------------------------------
+2. KEEP THE EXISTING BOOKING FORM
+-------------------------------------------------------
+
+Do not remove the booking form.
+
+Keep the existing fields:
+
+- Full name
+- Service
+- Preferred date
+- Phone number
+
+If the current form contains additional useful fields, preserve them.
+
+The main navigation button “BOOK NOW” or “RESERVATION” must continue to scroll or navigate to the booking form.
+
+Do not make the navigation booking button open WhatsApp directly.
+
+-------------------------------------------------------
+3. BOOKING FORM SUBMISSION VIA WHATSAPP
+-------------------------------------------------------
+
+When the customer completes the form and clicks the submit button, do not send the form to an API, email service or database.
+
+Instead:
+
+1. Validate all required fields.
+2. Generate a structured WhatsApp message from the form values.
+3. Open WhatsApp using the number:
+   385981809623
+4. Insert the completed booking details into the WhatsApp message.
+5. Let the customer review the message and manually press Send in WhatsApp.
+
+Use this message format:
+
+Hello, I would like to request an appointment at Capelli Hair Salon.
+
+Name: [FULL NAME]
+Service: [SELECTED SERVICE]
+Preferred date: [SELECTED DATE]
+Phone: [PHONE NUMBER]
+
+Please let me know whether this appointment is available.
+
+If the website language is Croatian, use:
+
+Pozdrav, želim poslati upit za termin u frizerskom salonu Capelli.
+
+Ime i prezime: [IME I PREZIME]
+Usluga: [ODABRANA USLUGA]
+Željeni datum: [ODABRANI DATUM]
+Telefon: [BROJ TELEFONA]
+
+Molim vas javite mi je li termin dostupan.
+
+Use the currently active website language when generating the message.
+
+-------------------------------------------------------
+4. WHATSAPP URL
+-------------------------------------------------------
+
+Use the WhatsApp click-to-chat format:
+
+https://wa.me/385981809623?text=ENCODED_MESSAGE
+
+Always encode the generated message using:
+
+encodeURIComponent(message)
+
+Example helper:
+
+const WHATSAPP_NUMBER = "385981809623";
+
+export function createWhatsAppUrl(message) {
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+}
+
+-------------------------------------------------------
+5. FORM SUBMIT BUTTON
+-------------------------------------------------------
+
+Keep the current submit button design.
+
+The button text may remain:
+
+“POŠALJITE UPIT”
+
+or in English:
+
+“SEND ENQUIRY”
+
+On click:
+
+- prevent the default form submission
+- validate the form
+- generate the WhatsApp message
+- open WhatsApp in a new tab
+- preserve the entered values unless the user manually clears the form
+
+Use:
+
+target="_blank"
+rel="noopener noreferrer"
+
+If opening the URL programmatically, use:
+
+window.open(whatsAppUrl, "_blank", "noopener,noreferrer");
+
+-------------------------------------------------------
+6. FORM VALIDATION
+-------------------------------------------------------
+
+Required fields:
+
+- Full name
+- Service
+- Preferred date
+- Phone number
+
+Show clear inline validation messages.
+
+Examples:
+
+- “Please enter your full name.”
+- “Please select a service.”
+- “Please select your preferred date.”
+- “Please enter your phone number.”
+
+For the Croatian version:
+
+- “Unesite ime i prezime.”
+- “Odaberite uslugu.”
+- “Odaberite željeni datum.”
+- “Unesite broj telefona.”
+
+Do not open WhatsApp if required fields are missing.
+
+-------------------------------------------------------
+7. DATE HANDLING
+-------------------------------------------------------
+
+Do not allow a date in the past.
+
+Use the user’s selected local date without changing it due to timezone conversion.
+
+Display the date in a readable format inside the WhatsApp message.
+
+Croatian example:
+
+03. 08. 2026.
+
+English example:
+
+3 August 2026
+
+-------------------------------------------------------
+8. SERVICE SELECTION
+-------------------------------------------------------
+
+The service dropdown must use the existing service names from the website data.
+
+Do not duplicate or hardcode service names separately if they already exist in a shared data file.
+
+The selected service name must appear correctly in the WhatsApp message.
+
+-------------------------------------------------------
+9. GENERAL WHATSAPP CONTACT
+-------------------------------------------------------
+
+A general floating WhatsApp button may remain available for customers who do not want to complete the booking form.
+
+General message:
+
+Croatian:
+“Pozdrav, imam upit za frizerski salon Capelli.”
+
+English:
+“Hello, I have a question about Capelli Hair Salon.”
+
+This general button must not replace the booking form.
+
+-------------------------------------------------------
+10. CONTACT SECTION
+-------------------------------------------------------
+
+Clearly display WhatsApp as the primary contact channel.
+
+Visible number:
+
+098 180 9623
+
+Internal WhatsApp number:
+
+385981809623
+
+Suggested text:
+
+Croatian:
+“Rezervacije i upiti putem WhatsAppa”
+
+English:
+“Bookings and enquiries via WhatsApp”
+
+-------------------------------------------------------
+11. CENTRAL WHATSAPP CONFIGURATION
+-------------------------------------------------------
+
+Do not hardcode the WhatsApp number in several components.
+
+Create one shared configuration or helper file.
+
+Example:
+
+export const WHATSAPP_NUMBER = "385981809623";
+
+export const createWhatsAppUrl = (message) =>
+  `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
+Create reusable message helpers for:
+
+- general enquiry
+- completed booking form
+
+Example:
+
+export function createBookingMessage({
+  fullName,
+  service,
+  preferredDate,
+  phone,
+  language,
+}) {
+  // Return the correctly formatted Croatian or English message.
+}
+
+-------------------------------------------------------
+12. ACCESSIBILITY
+-------------------------------------------------------
+
+Ensure:
+
+- every field has a visible label
+- inputs use correct name and autocomplete attributes
+- validation messages are associated with their fields
+- keyboard navigation works
+- focus styles remain visible
+- the submit button remains a semantic button
+- the form is usable on mobile devices
+
+-------------------------------------------------------
+13. DESIGN
+-------------------------------------------------------
+
+Preserve the current design.
+
+Do not modify:
+
+- logo
+- navigation layout
+- typography
+- colors
+- gallery
+- testimonials
+- about section
+- animations
+- general spacing
+
+Only modify:
+
+- service price visibility
+- booking form submission logic
+- WhatsApp integration
+- form validation where necessary
+
+-------------------------------------------------------
+14. FINAL QA
+-------------------------------------------------------
+
+After implementation, verify:
+
+- no service prices remain anywhere
+- no euro symbols associated with service prices remain
+- the booking form is still present
+- the navigation booking button still leads to the form
+- the form validates required fields
+- the form generates the correct WhatsApp message
+- the customer’s entered details appear correctly in WhatsApp
+- Croatian and English messages match the active website language
+- no past date can be selected
+- all WhatsApp links use 385981809623
+- WhatsApp opens correctly on desktop and mobile
+- no JavaScript or TypeScript errors remain
+- no unused imports remain
+- no dead code remains
+- the layout remains fully responsive
+
+Before making changes, inspect the project structure and identify:
+
+- service components
+- service data source
+- booking form component
+- navigation booking button
+- language or translation system
+- contact section
+- existing WhatsApp helper or configuration
+
+Make targeted modifications without rewriting unrelated parts of the project.
+
+At the end, list every modified file and briefly explain what was changed.

@@ -1,0 +1,141 @@
+/* ==========================================================================
+   Breakpoint: collapse to mobile navigation
+   ========================================================================== */
+
+@media (max-width: 960px) {
+  .site-nav {
+    position: fixed;
+    inset: 0;
+    top: 0;
+    z-index: 40;
+    background: var(--color-bg);
+    padding: 100px var(--space-4) var(--space-4);
+    transform: translateX(100%);
+    transition: transform var(--duration-base) var(--ease-slow);
+    overflow-y: auto;
+  }
+
+  .site-nav[data-open='true'] {
+    transform: translateX(0);
+  }
+
+  .site-nav__list {
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .site-nav__link {
+    font-size: 1rem;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+}
+
+/* ==========================================================================
+   Breakpoint: stacked section layouts
+   ========================================================================== */
+
+@media (max-width: 900px) {
+  .story {
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+    padding: 140px var(--space-3);
+  }
+
+  .story--secondary .story__media {
+    order: 0;
+  }
+
+  .services,
+  .products,
+  .booking,
+  .gallery,
+  .reviews,
+  .contact {
+    padding: 140px var(--space-3);
+  }
+
+  .service-item {
+    grid-template-columns: 1fr;
+  }
+
+  .service-item__price {
+    text-align: left;
+    margin-top: var(--space-1);
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 170px;
+  }
+
+  .gallery-item--feature,
+  .gallery-item--wide,
+  .gallery-item--compact {
+    grid-column: span 1;
+    grid-row: span 2;
+  }
+
+  .site-footer__inner {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hero__content {
+    padding: 60px var(--space-3);
+    margin: var(--space-2);
+  }
+
+  .contact__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+  }
+
+  body {
+    padding-bottom: 76px;
+  }
+
+  .sticky-actions {
+    display: flex;
+  }
+}
+
+/* ==========================================================================
+   Breakpoint: small phones
+   ========================================================================== */
+
+@media (max-width: 480px) {
+  .hero__title {
+    font-size: 2.2rem;
+  }
+
+  .hero__content {
+    padding: 48px var(--space-3);
+  }
+
+  .site-footer__inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   Reduced motion
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
